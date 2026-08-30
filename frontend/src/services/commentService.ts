@@ -1,0 +1,1 @@
+import api from './api'; import type {User} from '../types'; export interface Comment{id:number;message:string;createdAt:string;author:User} export const comments=(id:string)=>api.get<Comment[]>(`/tickets/${id}/comments`).then(r=>r.data); export const addComment=(id:string,message:string)=>api.post<Comment>(`/tickets/${id}/comments`,{message}).then(r=>r.data);

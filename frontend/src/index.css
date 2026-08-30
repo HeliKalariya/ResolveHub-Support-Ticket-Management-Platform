@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme { --color-brand-50:#eff6ff; --color-brand-600:#2563eb; --color-slate-950:#0f172a; }
+
+@layer base {
+  html { min-width: 320px; }
+  html, body, button, input, select, textarea { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+  body { @apply min-w-[320px] bg-slate-50 text-slate-900 antialiased; }
+  button { @apply cursor-pointer; }
+  button:disabled { @apply cursor-not-allowed; }
+  input, select, textarea { max-width: 100%; }
+}
+
+.font-mono { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; }

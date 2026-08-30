@@ -1,0 +1,1 @@
+package com.resolvehub.backend.dto; import com.resolvehub.backend.enums.TicketPriority; import jakarta.validation.constraints.NotNull; public record PriorityRequest(@NotNull TicketPriority priority){}

@@ -1,0 +1,1 @@
+package com.resolvehub.backend.dto; import java.util.Map; public record DashboardStatsResponse(long totalTickets,long openTickets,long inProgressTickets,long resolvedTickets,long closedTickets,long highPriorityTickets,Map<String,Long> byStatus,Map<String,Long> byPriority,Map<String,Long> byCategory){}

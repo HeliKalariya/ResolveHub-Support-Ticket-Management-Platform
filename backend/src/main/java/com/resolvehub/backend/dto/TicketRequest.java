@@ -1,0 +1,1 @@
+package com.resolvehub.backend.dto; import com.resolvehub.backend.enums.*; import jakarta.validation.constraints.*; public record TicketRequest(@NotBlank @Size(max=150) String title,@NotBlank @Size(max=10000) String description,@NotNull TicketCategory category,@NotNull TicketPriority priority){}

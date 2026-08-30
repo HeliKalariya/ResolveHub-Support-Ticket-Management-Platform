@@ -1,20 +1,8 @@
-# Frontend
 frontend/node_modules/
 frontend/dist/
-
-# Backend
 backend/target/
-backend/.mvn/wrapper/maven-wrapper.jar
-
-# Editors and OS
-.idea/
-.vscode/
-*.iml
-.classpath
-.project
-.settings/
-.DS_Store
-
-# Local configuration
 .env
-application-local.yml
+frontend/.env
+.idea/
+*.iml
+backend/src/main/resources/application-local.properties

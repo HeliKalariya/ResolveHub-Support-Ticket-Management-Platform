@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: resolvehub-api
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3306/resolvehub?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true}
+    username: ${DB_USERNAME:resolvehub_user}
+    password: ${DB_PASSWORD:resolvehub_password}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  port: 8080

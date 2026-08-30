@@ -1,0 +1,2 @@
+package com.resolvehub.backend.controller; import com.resolvehub.backend.dto.DashboardStatsResponse; import com.resolvehub.backend.service.DashboardService; import org.springframework.security.core.Authentication; import org.springframework.web.bind.annotation.*;
+@RestController @RequestMapping("/api/dashboard") public class DashboardController { private final DashboardService service; public DashboardController(DashboardService service){this.service=service;} @GetMapping("/stats") public DashboardStatsResponse stats(Authentication a){return service.stats(a.getName());} }

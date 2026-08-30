@@ -1,0 +1,1 @@
+package com.resolvehub.backend.dto; import com.resolvehub.backend.enums.Role; import java.time.Instant; public record UserResponse(Long id,String name,String email,Role role,boolean enabled,Instant createdAt,long ticketCount){}

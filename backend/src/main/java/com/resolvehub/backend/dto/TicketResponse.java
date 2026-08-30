@@ -1,0 +1,1 @@
+package com.resolvehub.backend.dto; import com.resolvehub.backend.enums.*; import java.time.Instant; public record TicketResponse(Long id,String title,String description,TicketCategory category,TicketPriority priority,TicketStatus status,Instant createdAt,Instant updatedAt,UserResponse createdBy,UserResponse assignedTo){}
