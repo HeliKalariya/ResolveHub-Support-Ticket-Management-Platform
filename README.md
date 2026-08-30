@@ -317,5 +317,4 @@ npm run build
 
 # Start frontend development server
 npm run dev
-```#   R e s o l v e H u b - S u p p o r t - T i c k e t - M a n a g e m e n t - P l a t f o r m  
- 
+```
