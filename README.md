@@ -2,9 +2,7 @@
 
 > **Support. Track. Resolve.**
 
-ResolveHub is a full-stack support ticket management platform built as a portfolio and interview-preparation project. It lets customers raise and track tickets, support staff manage their assigned queue, and an administrator manage users, ticket assignment, and analytics.
-
-> This is a learning/portfolio application. It demonstrates secure application fundamentals, but it is not presented as production-ready security infrastructure.
+ResolveHub is a full-stack support ticket management platform. It lets customers raise and track tickets, support staff manage their assigned queue, and an administrator manage users, ticket assignment, and analytics.
 
 ## Features
 
